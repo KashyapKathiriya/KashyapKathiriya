@@ -1,72 +1,45 @@
-<div align="center">
+# Kashyap Kathiriya
 
-# Hi, I'm Kashyap 👋
+Full stack developer in Surat, Gujarat. I work mostly with TypeScript, React, Next.js and Node.js, currently on workflow automation and AI features.
 
-**Full Stack Developer building AI workflow automation and web applications with TypeScript, React, Next.js and Node.js.**
+[LinkedIn](https://linkedin.com/in/kashyap-kathiriya-dev) · [kashyap16126@gmail.com](mailto:kashyap16126@gmail.com)
 
-[LinkedIn](https://linkedin.com/in/kashyap-kathiriya-dev) · [Email](mailto:kashyap16126@gmail.com) · [Live: TotumForge](https://totumforge-app.vercel.app)
+## TotumForge
 
-</div>
+[totumforge-app.vercel.app](https://totumforge-app.vercel.app) · [code](https://github.com/KashyapKathiriya/totumforge-app)
 
----
-
-## 💼 Experience
-
-### Full Stack Developer · Empiric Infotech LLP
-*Apr 2026 – Present · Surat, Gujarat*
-
-- **TaskFlow AI**: an async DAG workflow engine with versioning and human review steps, RAG knowledge bases on pgvector, tool-calling AI agents and MCP servers
-- **RotationCal**: a scheduling engine behind 20 tools, as an offline-first PWA with PDF, calendar and CSV export
-- **Developer toolkit**: an interactive documentation portal for UI components, React hooks and reusable patterns
-
-### Frontend Developer Intern · OptimumBrew Technology LLP
-*Sep 2025 – Dec 2025 · Surat, Gujarat*
-
-- An authenticated Angular admin panel backed by REST APIs, with layouts for desktop and mobile
-
-## 🚀 Live projects
-
-### [TotumForge](https://totumforge-app.vercel.app)
-
-274 tools for code, text, PDFs and images that run in your browser, without uploading your files.
+274 tools for code, text, PDFs and images. They run in your browser, so your files are not uploaded. Built with Next.js, React, TypeScript and Tailwind CSS, with each tool running in a web worker.
 
 [![TotumForge home page](images/totumforge.png)](https://totumforge-app.vercel.app)
 
-- Each tool runs in a web worker, separate from the interface
-- A tool declares its inputs and options, and its page is drawn from that
-- Unit tests for the tools, and browser tests in Chromium, Firefox and WebKit
+## Work
 
-`Next.js` · `React` · `TypeScript` · `Tailwind CSS` · `Web Workers` · `WebGL`
+**Full Stack Developer, Empiric Infotech LLP** (Apr 2026 – present)
 
-**[Live app](https://totumforge-app.vercel.app)** · [Code](https://github.com/KashyapKathiriya/totumforge-app)
+- TaskFlow AI: a DAG workflow engine with human review steps, retrieval over pgvector, AI agents and MCP servers
+- RotationCal: scheduling tools that work offline, with PDF, calendar and CSV export
+- An internal documentation site for UI components and React hooks
 
-<!-- New live project: copy the block above. -->
+**Frontend Developer Intern, OptimumBrew Technology LLP** (Sep 2025 – Dec 2025)
 
-## 🛠 More on GitHub
+- An Angular admin panel for managing user records, backed by REST APIs
 
-| Project | What it is | Built with |
-| --- | --- | --- |
-| [MERN authentication](https://github.com/KashyapKathiriya/authentication-deploy) | Sign-in with access and refresh tokens, sessions and rate limiting | React, Express, MongoDB, Zod |
-| [Anime search client](https://github.com/KashyapKathiriya/AnimeJikenClientProject) | A client for the Jikan anime API | React, TypeScript, Bootstrap |
-| [Movie app](https://github.com/KashyapKathiriya/movie-app) | Movie search using the TMDB API | React, Appwrite, Tailwind CSS |
-| [Fabric.js experiments](https://github.com/KashyapKathiriya/angfab) | Small canvas apps | Angular, Fabric.js, TypeScript |
-| [NeetCode solutions](https://github.com/KashyapKathiriya/neetcode-submissions) | Coding practice, synced from NeetCode | JavaScript |
+## Other repositories
 
-## 🧰 Skills
+- [authentication-deploy](https://github.com/KashyapKathiriya/authentication-deploy): sign-in with refresh tokens and rate limiting (React, Express, MongoDB)
+- [AnimeJikenClientProject](https://github.com/KashyapKathiriya/AnimeJikenClientProject): a client for the Jikan anime API (React, TypeScript)
+- [movie-app](https://github.com/KashyapKathiriya/movie-app): movie search on the TMDB API (React, Appwrite)
+- [angfab](https://github.com/KashyapKathiriya/angfab): canvas experiments with Fabric.js (Angular)
+- [neetcode-submissions](https://github.com/KashyapKathiriya/neetcode-submissions): coding practice
 
-| Area | Tools |
-| --- | --- |
-| Languages | TypeScript, JavaScript, Python, HTML, CSS |
-| Front end | React, Next.js, React Flow, Angular, Zustand, TanStack Query, Tailwind CSS, Serwist, Docusaurus |
-| Back end | Node.js, Express, REST APIs, Zod, BullMQ, Server-Sent Events |
-| Data and AI | PostgreSQL, Prisma, pgvector, MongoDB, Redis, LLMs, AI agents, RAG, MCP |
-| Auth and integrations | OAuth 2.0, JWT, webhooks, Google Workspace, Atlassian, Slack, Teams, Telegram |
-| Testing and tooling | Vitest, Playwright, Docker Compose, Git, GitHub, pnpm |
+## Skills
 
-## 🎓 Education
+- Languages: TypeScript, JavaScript, Python, HTML, CSS
+- Front end: React, Next.js, Angular, React Flow, Zustand, TanStack Query, Tailwind CSS
+- Back end: Node.js, Express, Zod, BullMQ, Server-Sent Events
+- Data: PostgreSQL, Prisma, pgvector, MongoDB, Redis
+- Testing and tooling: Vitest, Playwright, Docker Compose, Git, pnpm
 
-**B.Tech in Computer Science and Engineering**, Uka Tarsadia University, 2022 – 2026
+## Education
 
-## 📫 Contact
-
-[LinkedIn](https://linkedin.com/in/kashyap-kathiriya-dev) · [kashyap16126@gmail.com](mailto:kashyap16126@gmail.com)
+B.Tech in Computer Science and Engineering, Uka Tarsadia University (2022 – 2026)

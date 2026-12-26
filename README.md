@@ -2,7 +2,7 @@
 
 Full stack developer in Surat, Gujarat. I work mostly with TypeScript, React, Next.js and Node.js, currently on workflow automation and AI features.
 
-[LinkedIn](https://linkedin.com/in/kashyap-kathiriya-dev) · [kashyap16126@gmail.com](mailto:kashyap16126@gmail.com)
+[Portfolio](https://kashyapkathiriya.github.io) · [LinkedIn](https://linkedin.com/in/kashyap-kathiriya-dev) · [kashyap16126@gmail.com](mailto:kashyap16126@gmail.com)
 
 ## TotumForge
 

@@ -2,13 +2,27 @@
 
 # Hi, I'm Kashyap 👋
 
-**I build web apps with TypeScript, React and Next.js.**
+**Full Stack Developer building AI workflow automation and web applications with TypeScript, React, Next.js and Node.js.**
 
-[Live: TotumForge](https://totumforge-app.vercel.app) · [Repositories](https://github.com/KashyapKathiriya?tab=repositories) · [Email](mailto:kashyap16126@gmail.com)
+[LinkedIn](https://linkedin.com/in/kashyap-kathiriya-dev) · [Email](mailto:kashyap16126@gmail.com) · [Live: TotumForge](https://totumforge-app.vercel.app)
 
 </div>
 
 ---
+
+## 💼 Experience
+
+### Full Stack Developer · Empiric Infotech LLP
+*Apr 2026 – Present · Surat, Gujarat*
+
+- **TaskFlow AI**: an async DAG workflow engine with versioning and human review steps, RAG knowledge bases on pgvector, tool-calling AI agents and MCP servers
+- **RotationCal**: a scheduling engine behind 20 tools, as an offline-first PWA with PDF, calendar and CSV export
+- **Developer toolkit**: an interactive documentation portal for UI components, React hooks and reusable patterns
+
+### Frontend Developer Intern · OptimumBrew Technology LLP
+*Sep 2025 – Dec 2025 · Surat, Gujarat*
+
+- An authenticated Angular admin panel backed by REST APIs, with layouts for desktop and mobile
 
 ## 🚀 Live projects
 
@@ -38,13 +52,21 @@
 | [Fabric.js experiments](https://github.com/KashyapKathiriya/angfab) | Small canvas apps | Angular, Fabric.js, TypeScript |
 | [NeetCode solutions](https://github.com/KashyapKathiriya/neetcode-submissions) | Coding practice, synced from NeetCode | JavaScript |
 
-## 🧰 Tools I use
+## 🧰 Skills
 
-**Languages:** TypeScript, JavaScript\
-**Front end:** React, Next.js, Angular, Tailwind CSS, Vite\
-**Back end:** Node.js, Express, MongoDB\
-**Testing:** Vitest, Playwright
+| Area | Tools |
+| --- | --- |
+| Languages | TypeScript, JavaScript, Python, HTML, CSS |
+| Front end | React, Next.js, React Flow, Angular, Zustand, TanStack Query, Tailwind CSS, Serwist, Docusaurus |
+| Back end | Node.js, Express, REST APIs, Zod, BullMQ, Server-Sent Events |
+| Data and AI | PostgreSQL, Prisma, pgvector, MongoDB, Redis, LLMs, AI agents, RAG, MCP |
+| Auth and integrations | OAuth 2.0, JWT, webhooks, Google Workspace, Atlassian, Slack, Teams, Telegram |
+| Testing and tooling | Vitest, Playwright, Docker Compose, Git, GitHub, pnpm |
+
+## 🎓 Education
+
+**B.Tech in Computer Science and Engineering**, Uka Tarsadia University, 2022 – 2026
 
 ## 📫 Contact
 
-[kashyap16126@gmail.com](mailto:kashyap16126@gmail.com)
+[LinkedIn](https://linkedin.com/in/kashyap-kathiriya-dev) · [kashyap16126@gmail.com](mailto:kashyap16126@gmail.com)

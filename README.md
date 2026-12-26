@@ -17,4 +17,4 @@ I build web apps with TypeScript, React and Next.js.
 
 ## Contact
 
-mesnalysis2011@gmail.com
+kashyap16126@gmail.com

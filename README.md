@@ -8,7 +8,7 @@ Full stack developer in Surat, Gujarat. I work mostly with TypeScript, React, Ne
 
 [totumforge-app.vercel.app](https://totumforge-app.vercel.app) · [code](https://github.com/KashyapKathiriya/totumforge-app)
 
-274 tools for code, text, PDFs and images. They run in your browser, so your files are not uploaded. Built with Next.js, React, TypeScript and Tailwind CSS, with each tool running in a web worker.
+Over 600 free tools for code, text, PDFs and images. They run in your browser, so your files are not uploaded. Built with Next.js, React, TypeScript and Tailwind CSS, with each tool running in a web worker.
 
 [![TotumForge home page](images/totumforge.png)](https://totumforge-app.vercel.app)
 
